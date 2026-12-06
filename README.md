@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Xiao Yuan
 
-<img src="profile_mascot.png" width="50" height="auto" />
+<img src="profile_mascot.png" width="150" height="auto" />
 
 ### Seint Seint Thu • Xiao Yuan Lv
 
